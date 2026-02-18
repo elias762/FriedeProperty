@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(node:*)",
+      "Bash(npm --version:*)",
+      "Bash(git --version:*)",
+      "Bash(git init:*)",
+      "Bash(npx bmad-method install --directory . --modules bmm --tools claude-code --yes)",
+      "WebFetch(domain:www.friede-property.com)",
+      "Bash(npx create-next-app@14:*)",
+      "Bash(npm install:*)",
+      "Bash(test:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx next dev:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(curl:*)",
+      "Bash(tasklist:*)",
+      "Bash(wmic process where \"name=''node.exe''\" get processid,commandline)",
+      "Bash(powershell.exe -Command \"Get-NetTCPConnection -State Listen | Where-Object {\\($_.LocalPort -ge 3000\\) -and \\($_.LocalPort -le 3010\\)} | Select-Object LocalPort,OwningProcess | Format-Table\")",
+      "Bash(powershell.exe -Command \"Get-Process -Id 83544 | Select-Object ProcessName,Path | Format-Table -AutoSize; Get-Process -Id 101868 | Select-Object ProcessName,Path | Format-Table -AutoSize; Get-Process -Id 102136 | Select-Object ProcessName,Path | Format-Table -AutoSize\")",
+      "Bash(powershell.exe -Command \"Get-CimInstance Win32_Process -Filter ''ProcessId=83544'' | Select-Object CommandLine | Format-List\")",
+      "Bash(powershell.exe -Command \"Get-CimInstance Win32_Process -Filter ''ProcessId=101868'' | Select-Object CommandLine | Format-List\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 101868 -Force\")",
+      "Bash(powershell.exe -Command \"Stop-Process -Id 102136 -Force\")",
+      "Bash(git add:*)"
+    ]
+  }
+}
